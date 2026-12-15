@@ -1,3 +1,8 @@
+/* ⬡ CK42X · ck42x.com
+ * flipper-ck42x-dopeflipper: Flipper Zero DopeWars market game
+ * gold on black. sting once.
+ */
+
 #include <furi.h>
 #include <furi_hal.h>
 #include <gui/gui.h>

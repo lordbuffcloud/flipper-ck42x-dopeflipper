@@ -1,5 +1,7 @@
 # CK42X DopeWars for Flipper Zero
 
+> gold on black. sting once.
+
 A small CK42X-branded Flipper Zero `.fap` port of the browser game, with the global bridge at <https://www.ck42x.com/dopeflipper>.
 
 ## Gameplay
